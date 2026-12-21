@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11/funtoons/rain-laundry-20261221/reward.svg)](https://make.fun/c/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
 
 Entry for the make.fun competition
-[One Image: Rain Starts the Second the Laundry Goes Out](https://make.fun/c/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11).
+[One Image: Rain Starts the Second the Laundry Goes Out](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11).
 
 `main.py` is a pure Python standard-library program (no Pillow) that draws one
 1024x1024 scene at 2x supersampling, box-downsamples it, and encodes a PNG
